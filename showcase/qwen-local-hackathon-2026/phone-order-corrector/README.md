@@ -418,6 +418,6 @@ Built using:
 
 Thanks to the Qwen team and the `finetune-anywhere` hackathon organizers for providing the opportunity to explore local fine-tuning and deployment of small language models.
 
-Demo video: `<VIDEO_URL>`
+Demo video: (https://www.loom.com/share/dfcd2f394830432fadce91140f67c8b9)
 
-Code and data scripts: `<REPO_URL>`
+Code and data scripts: https://github.com/Nomankhan30/phone-order-corrector

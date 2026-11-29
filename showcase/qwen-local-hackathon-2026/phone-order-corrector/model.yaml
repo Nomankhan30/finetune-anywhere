@@ -36,7 +36,7 @@ hardware_tested: >-
   (approximately 15 GB VRAM). llama.cpp inference used GPU offloading.
   Personal-computer inference and Ollama were not tested.
 
-demo_video: https://
+demo_video: (https://www.loom.com/share/dfcd2f394830432fadce91140f67c8b9)
 repo_link: https://github.com/Nomankhan30/phone-order-corrector
 
 before_after:
